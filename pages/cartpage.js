@@ -1,6 +1,7 @@
 export class CartPage{
     constructor(page){
         this.page = page;
+        
         this.cart = page.locator("//a[text()='Cart']");  
         this.placeorder = page.locator("//button[text()='Place Order']");
         this.name = page.locator("//input[@id='name']");
